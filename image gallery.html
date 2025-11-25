@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <h1 class="title">📸 My Image Gallery</h1>
+
+  <!-- Filter Buttons (Bonus Feature) -->
+  <div class="filter-buttons">
+    <button class="btn active" data-filter="all">All</button>
+    <button class="btn" data-filter="nature">Nature</button>
+    <button class="btn" data-filter="city">City</button>
+    <button class="btn" data-filter="animals">Animals</button>
+    <button class="btn" data-filter="cars">Animals</button>
+    <button class="btn" data-filter="home">Animals</button>
+    <button class="btn" data-filter="office">Animals</button>
+  </div>
+
+  <!-- Image Gallery -->
+  <div class="gallery">
+    <div class="image nature"><img src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8=" alt="Nature"></div>
+    <div class="image city"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc6XQJ89GAs2U7OGF7V1PlqOAr7p6ZZcSn7g&s" alt="City"></div>
+    <div class="image animals"><img src="https://t4.ftcdn.net/jpg/05/06/97/33/360_F_506973329_NCSJOKETJUZjIW8udBA5LWfZ9vep4kV1.jpg" alt="Animal"></div>
+    <div class="image nature"><img src="https://thumbs.dreamstime.com/b/wildflowers-blooming-sunset-nature-scenery-wildflowers-blooming-sunset-nature-scenery-388164189.jpg" alt="Nature"></div>
+    <div class="image city"><img src="https://img.freepik.com/free-photo/los-angeles-downtown-buildings-night_649448-298.jpg?semt=ais_hybrid&w=740&q=80" alt="City"></div>
+    <div class="image animals"><img src="https://cdn.britannica.com/94/494-050-A674AD3A/Fallow-deer-dama-dama.jpg" alt="Animal"></div>
+    <div class="image cars"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlIbGfrTklFkG5_1FuNIo4QalPEc1Ah4wAgQ&s" alt="cars"></div>
+    <div class="image cars"><img src="https://www.spinny.com/blog/wp-content/uploads/2024/09/videoframe_0.webp" alt="cars"></div>
+
+  </div>
+
+  <!-- Lightbox View -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-image" id="lightbox-image">
+    <div class="lightbox-controls">
+      <button id="prev">⏮</button>
+      <button id="next">⏭</button>
+    </div>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>
